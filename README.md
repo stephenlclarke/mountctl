@@ -1,5 +1,7 @@
 # mountctl
 
+[![Platform: macOS](https://img.shields.io/badge/apple-macOS-lightgrey?logo=apple&logoColor=white)](#install)
+
 `mountctl` is a small macOS helper for:
 
 - forcing the London office DNS server to the front of the resolver list
